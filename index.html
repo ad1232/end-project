@@ -23,10 +23,23 @@
 </head>
 
 <body>
+<header>
+  <h1>Hitta Recept </h1>
+  <p>Sök efter ett recept baserat på namn eller ingrediens</p>
+</header>
 
-  <!-- Add your site or application content here -->
-  <p>Hello world! This is HTML5 Boilerplate.</p>
-  <script src="js/app.js"></script>
+<main>
+  <!-- Sökfält -->
+  <div id="search-section">
+    <input type="text" id="searchInput" placeholder="Skriv t.ex. 'meat'...">
+    <button id="searchBtn">Sök</button>
+  </div>
+
+  <!-- Resultat visas här -->
+  <div id="results" class="meal-container"></div>
+</main>
+
+<script src="js/app.js"></script>
 
 </body>
 
